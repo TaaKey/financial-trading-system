@@ -1,0 +1,30 @@
+package com.taakey.fts.dto;
+
+import lombok.Data;
+import lombok.EqualsAndHashCode;
+
+import java.math.BigDecimal;
+
+/**
+ * 创建 Kline 时的 DTO 对象
+ */
+@Data
+@EqualsAndHashCode
+public class CreateKLineDto {
+
+    /**
+     * 交易对名称
+     */
+    private String symbol;
+
+    /**
+     * 交易的价格
+     */
+    private BigDecimal price;
+
+    /**
+     * 交易的数量
+     */
+    private BigDecimal volume;
+
+}

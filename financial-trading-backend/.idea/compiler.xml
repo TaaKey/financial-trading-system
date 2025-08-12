@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="trading-common" />
+        <module name="notification-api" />
+        <module name="finance-service" />
+        <module name="admin-api" />
+        <module name="match-service" />
+        <module name="notification-service" />
+        <module name="trading-task" />
+        <module name="exchange-service" />
+        <module name="authorization-server" />
+        <module name="match-api" />
+        <module name="exchange-api" />
+        <module name="gateway-server" />
+        <module name="member-service" />
+        <module name="member-api" />
+        <module name="finance-api" />
+        <module name="admin-service" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="statistics-api" target="1.5" />
+      <module name="statistics-service" target="1.5" />
+      <module name="trading-statistics" target="1.5" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="admin-api" options="" />
+      <module name="admin-service" options="" />
+      <module name="authorization-server" options="" />
+      <module name="exchange-api" options="" />
+      <module name="exchange-service" options="" />
+      <module name="finance-api" options="" />
+      <module name="finance-service" options="" />
+      <module name="gateway-server" options="" />
+      <module name="match-api" options="" />
+      <module name="match-service" options="" />
+      <module name="member-api" options="" />
+      <module name="member-service" options="" />
+      <module name="notification-api" options="" />
+      <module name="notification-service" options="" />
+      <module name="statistics-api" options="" />
+      <module name="statistics-service" options="" />
+      <module name="trading-common" options="" />
+      <module name="trading-task" options="" />
+    </option>
+  </component>
+</project>

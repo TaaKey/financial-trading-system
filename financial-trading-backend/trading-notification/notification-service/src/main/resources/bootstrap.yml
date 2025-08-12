@@ -1,0 +1,36 @@
+spring:
+  application:
+    name: chan-service
+  cloud:  # nacos地址
+    nacos:
+      server-addr: nacos-server:8848
+      config:
+        file-extension: yaml
+    stream:
+      bindings:
+        # 方式 1：纯文本格式的数据
+        #tio_group: {destination: tio_group, content-type: text/plain, group: tio-group, consumer.maxAttempts: 1}
+        # 方式 2：json 格式的数据
+        tio_group: {destination: tio_group, content-type: application/json, group: tio-group, consumer.maxAttempts: 1}
+      rocketmq:
+        binder:
+          name-server: rocket-server:9876
+  profiles:
+    active: dev
+# 拉取的配置文件的dataID =  chan-service-dev.yaml
+
+# tio的配置文件
+tio:
+  websocket:
+    server:
+      port: 8326  # 监听的  websocket 端口
+      heartbeat-timeout: 600000  # 心跳时间
+#    cluster:  # 开启集群
+#      enabled: true
+#      redis: #  集群基于 Redis Pus/Sub
+#        ip: redis-server
+#        port: 6379
+#        password:  Ltd3411??
+#      group: true #
+#      user: true
+#      all: true

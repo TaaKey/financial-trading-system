@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-admin/admin-api/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-admin/admin-api/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-admin/admin-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-admin/admin-service/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-admin/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-admin/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-common/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-common/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-exchange/exchange-api/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-exchange/exchange-api/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-exchange/exchange-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-exchange/exchange-service/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-exchange/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-exchange/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-finance/finance-api/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-finance/finance-api/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-finance/finance-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-finance/finance-service/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-finance/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-finance/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-iaas/authorization-server/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-iaas/authorization-server/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-iaas/gateway-server/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-iaas/gateway-server/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-iaas/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-iaas/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-match/match-api/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-match/match-api/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-match/match-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-match/match-service/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-match/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-match/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-member/member-api/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-member/member-api/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-member/member-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-member/member-service/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-member/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-member/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-notification/notification-api/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-notification/notification-api/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-notification/notification-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-notification/notification-service/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-notification/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-notification/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-statistics/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-statistics/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-statistics/statistics-api/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-statistics/statistics-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-task/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trading-task/src/main/resources" charset="UTF-8" />
+  </component>
+</project>
